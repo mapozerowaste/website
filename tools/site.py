@@ -273,9 +273,9 @@ def _desc(x, fallback):
     if isinstance(t, list): t = t[0]
     return _h.escape(re.sub(r'\s+', ' ', t)[:150], quote=True)
 import glob
-for _f in glob.glob('news/*.html') + glob.glob('record/*.html'):   # 없어진 글의 옛 페이지 정리
+for _f in glob.glob('news/*.html') + glob.glob('record/*.html') + glob.glob('activity/*.html'):   # 없어진 글의 옛 페이지 정리
     os.remove(_f)
-os.makedirs('news', exist_ok=True); os.makedirs('record', exist_ok=True)
+os.makedirs('news', exist_ok=True); os.makedirs('record', exist_ok=True); os.makedirs('activity', exist_ok=True)
 import datetime
 STATIC_PAGES = []
 _news = {n['id']: n for n in _D['news']}
@@ -296,6 +296,12 @@ for i in _D['static']['record']:
     title = _h.escape((x.get('title') or '목소리와 기록') + ' - 마포자원순환네트워크', quote=True)
     page(f'record/{i}.html', 'statements', title, _desc(x, '마포자원순환네트워크의 성명·논평, 자료집, 언론 보도'), '<article class="post" data-render="record"></article>', did=i, ogimg=_photo(x), lastmod=_iso(x.get('date', '2025.06.30')))
     STATIC_PAGES.append(f'record/{i}.html')
+import activity_pages as _ap
+_ald = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": _ap.SM_TITLE, "datePublished": _ap.SM_DATE,
+    "author": {"@type": "Organization", "name": "마포자원순환네트워크"}, "publisher": {"@type": "Organization", "name": "마포자원순환네트워크", "logo": {"@type": "ImageObject", "url": BASE + "assets/logo.png"}},
+    "image": BASE + "assets/photos/press-conference-1.jpg", "mainEntityOfPage": BASE + 'activity/' + _ap.SM_ID + '.html'}, ensure_ascii=False)
+page(f'activity/{_ap.SM_ID}.html', 'activities', _h.escape(_ap.SM_TITLE + ' - 마포자원순환네트워크', quote=True), _h.escape(_ap.SM_DESC, quote=True), _ap.supermarket_main(), ogimg=BASE + 'assets/photos/press-conference-1.jpg', ld=_ald, lastmod=_ap.SM_DATE)
+STATIC_PAGES.append(f'activity/{_ap.SM_ID}.html')
 open('tools/.static_pages.txt', 'w').write('\n'.join(STATIC_PAGES))
 today = datetime.date.today().isoformat()
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc><lastmod>{m or today}</lastmod></url>\n' for u, m in SITEMAP) + '</urlset>\n')

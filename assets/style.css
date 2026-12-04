@@ -78,7 +78,7 @@ h1, h2, h3 { font-family: var(--head); margin: 0; letter-spacing: -0.01em; }
 .stats { margin-top: -72px; position: relative; }
 .stats .box { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px 48px; box-shadow: 0 12px 32px rgba(18, 38, 27, .10); }
 .stat b { display: block; font-family: var(--head); font-weight: 900; font-size: 40px; line-height: 1.2; color: var(--green); }
-.stat span { font-size: 15px; color: var(--muted); }
+.stat span { color: #fff; font-size: 15px; color: var(--muted); }
 
 /* cards */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin-top: 40px; }
@@ -322,3 +322,37 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 @media (max-width: 640px) { .mission-panel { padding: 22px 20px; } }
 
 .post-img.tall { width: auto; max-width: min(100%, 360px); max-height: 520px; margin-left: auto; margin-right: auto; }
+
+/* 활동 상세 페이지(슈퍼마켓 감사 결과 등) */
+.act-page { max-width: 860px; }
+.act-page .lead { font-size: 20px; line-height: 1.8; color: var(--ink-2); margin: 20px 0 0; }
+.act-page h2 { margin-top: 64px; padding-top: 28px; border-top: 3px solid var(--yellow); font-weight: 900; font-size: clamp(24px, 2.6vw, 30px); line-height: 1.4; }
+.act-page h3 { margin-top: 32px; font-size: 20px; font-weight: 800; color: var(--green); line-height: 1.5; }
+.act-page p { margin: 14px 0 0; font-size: 18px; line-height: 1.9; }
+.act-page .photo-cap { margin: 10px 0 0; font-size: 14px; color: var(--muted); text-align: center; }
+.act-page .check { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.act-page .check li { position: relative; padding: 14px 18px 14px 44px; background: var(--mint); border-radius: 14px; font-size: 17px; line-height: 1.8; }
+.act-page .check li::before { content: ''; position: absolute; left: 18px; top: 24px; width: 12px; height: 12px; border-radius: 50%; background: var(--leaf); }
+.stat-grid { margin-top: 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.stat { background: var(--green); color: #fff; border-radius: 18px; padding: 22px 18px; display: flex; flex-direction: column; gap: 6px; }
+.stat b { font-family: var(--head); font-size: 44px; line-height: 1.1; font-weight: 900; color: var(--yellow); }
+.stat span { color: #fff; font-size: 15px; line-height: 1.5; font-weight: 600; }
+.stat small { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; color: #CFE3D2; }
+.cmp { margin-top: 18px; display: grid; gap: 18px; }
+.cmp-label { font-weight: 700; font-size: 16px; margin-bottom: 6px; }
+.cmp-bars { display: grid; gap: 4px; }
+.cmp-bar { min-width: 64px; border-radius: 6px; padding: 3px 10px; font-size: 14px; line-height: 1.6; white-space: nowrap; }
+.cmp-bar.kr { background: var(--green); color: #fff; }
+.cmp-bar.wd { background: var(--leaf-soft); color: var(--ink); }
+.cmp-note, .cmp-foot { font-size: 13px !important; color: var(--muted); margin: 4px 0 0; }
+.demands { margin: 18px 0 0; padding: 0; list-style: none; counter-reset: d; display: grid; gap: 12px; }
+.demands li { counter-increment: d; position: relative; padding: 16px 20px 16px 68px; background: var(--cream); border-radius: 16px; display: grid; gap: 2px; }
+.demands li::before { content: counter(d); position: absolute; left: 18px; top: 16px; width: 36px; height: 36px; border-radius: 50%; background: var(--green); color: #fff; font-weight: 900; display: grid; place-items: center; }
+.demands strong { font-size: 18px; line-height: 1.5; }
+.demands span { font-size: 15px; color: var(--muted); line-height: 1.7; }
+.quote { margin: 20px 0 0; padding: 18px 24px; border-left: 6px solid var(--leaf); background: var(--mint); border-radius: 0 14px 14px 0; font-size: 19px; font-weight: 700; line-height: 1.8; }
+.quote cite { display: block; margin-top: 6px; font-size: 14px; font-weight: 400; color: var(--muted); font-style: normal; }
+.act-page details { margin-top: 12px; border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; }
+.act-page details summary { cursor: pointer; font-weight: 700; }
+.act-page details p { font-size: 15px; line-height: 1.9; }
+@media (max-width: 760px) { .stat-grid { grid-template-columns: repeat(2, 1fr); } .stat b { font-size: 36px; } .act-page .lead { font-size: 18px; } }
