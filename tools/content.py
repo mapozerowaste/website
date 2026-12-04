@@ -5,7 +5,7 @@ LOGOS = {'(사)사람과마을':'assets/logos/saram-maeul.png','동네책방 개
 
 NEWS = [
  dict(id='press-supermarket', date='2026.11.25', cat='기자회견', title='‘2026 BFFP 슈퍼마켓 감사’ 한국 결과 발표 기자회견', text='스티로폼 92%, 리필 코너 0곳 — 5대 대형마트에 포장 감축을 요구합니다. 11월 25일(수) 오전 11시, 이마트 본사 앞에서 엽니다.', upcoming=True, when='2026-11-25 11:00', photo='press-banner.jpg'),
- dict(id='supermarket-audit', date='2026.06', cat='활동', title='#BFFP와 함께 슈퍼마켓 감사를 진행했습니다', text='6월 16일부터 29일까지 2주간 시민 감사단이 전국 대형 슈퍼마켓의 포장재와 재사용 기반시설을 직접 조사했습니다. 한국이 처음 참여한 #BFFP 글로벌 슈퍼마켓 감사입니다.', photo='audit-recruit-poster.jpg,audit-card-1.jpg,audit-card-2.jpg,audit-card-3.jpg', link='post.html#press-supermarket', linkText='결과 발표 기자회견 소식'),
+ dict(id='supermarket-audit', date='2026.06', cat='활동', title='#BFFP와 함께 슈퍼마켓 감사를 진행했습니다', text='5월 15일부터 7월 31일까지 시민 감사단이 전국 대형 슈퍼마켓의 포장재와 재사용 기반시설을 직접 조사했습니다. 한국이 처음 참여한 #BFFP 글로벌 슈퍼마켓 감사입니다.', photo='audit-recruit-poster.jpg,audit-card-1.jpg,audit-card-2.jpg,audit-card-3.jpg', link='post.html#press-supermarket', linkText='결과 발표 기자회견 소식'),
  dict(id='apartment-model', date='2026.03', cat='사업', title='제로웨이스트 공동주택 모델 만들기', text='마포구가 발주한 2026년 제로웨이스트 공동주택 모델 만들기 사업을 마포자원순환네트워크 이름으로 진행했습니다.'),
  dict(id='modu-network', date='2026.02', cat='연대', title='‘모두!자원순환네트워크’ 첫 모임', text='서울 자치구의 자원순환 네트워크가 함께하는 연대체 이름을 정하고 첫 모임을 열었습니다.'),
  dict(id='award', date='2026.02.25', cat='수상', title='서울환경연합 ‘환경디딤돌상’ 수상', text='서울환경연합이 마포자원순환네트워크에 환경디딤돌상을 수여했습니다.', photo='award-certificate.jpg'),
