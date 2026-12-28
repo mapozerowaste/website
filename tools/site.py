@@ -86,7 +86,7 @@ page('index.html', 'home', '마포자원순환네트워크 — 제로웨이스�
 <div class="actions"><a class="btn lg" href="join.html">연서명으로 함께하기 {ARROW}</a><a class="btn lg ghost" href="about.html">네트워크 소개</a></div>
 </div></section>
 <section class="wrap stats" aria-label="네트워크 현황"><div class="box">
-<div class="stat"><b data-render="count-orgs">18곳</b><span>연서명 단체·기업</span></div>
+<div class="stat"><b data-render="count-orgs">20곳</b><span>연서명 단체·기업</span></div>
 <div class="stat"><b data-render="count-persons">6명</b><span>연서명 개인</span></div>
 <div class="stat"><b>2025.06</b><span>마포자원순환네트워크 출범</span></div>
 <div class="stat"><b style="font-size:32px">GAIA · #BFFP</b><span>국제 연대 네트워크 회원</span></div>
@@ -201,7 +201,7 @@ page('post.html', 'news', '소식 - 마포자원순환네트워크', '마포자�
 page('people.html', 'people', '함께하는 사람들 - 마포자원순환네트워크', '마포자원순환네트워크에 연서명한 단체·기업과 협력 네트워크.', hero('함께하는','사람들','이름을 올린 것으로<br>연대는 시작됩니다','마포자원순환네트워크는 하나의 조직이 아니라, 뜻에 동의해 연서명한<br>단체·기업·개인의 느슨한 연대조직입니다.') + f'''
 <section class="sec tight"><div class="wrap">
 <div class="stats" style="margin:0"><div class="box" style="box-shadow:none;background:var(--mint);border:0">
-<div class="stat"><b data-render="count-orgs">18곳</b><span>연서명 단체·기업</span></div>
+<div class="stat"><b data-render="count-orgs">20곳</b><span>연서명 단체·기업</span></div>
 <div class="stat"><b data-render="count-persons">6명</b><span>연서명 개인 (이름은 공개하지 않습니다)</span></div>
 </div></div>
 </div></section>
