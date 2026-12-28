@@ -10,7 +10,7 @@ NEWS = [
  dict(id='modu-network', date='2026.02', cat='연대', title='‘모두!자원순환네트워크’ 첫 모임', text='서울 자치구의 자원순환 네트워크가 함께하는 연대체 이름을 정하고 첫 모임을 열었습니다.'),
  dict(id='award', date='2026.02.25', cat='수상', title='서울환경연합 ‘환경디딤돌상’ 수상', text='서울환경연합이 마포자원순환네트워크에 환경디딤돌상을 수여했습니다.', photo='award-certificate.jpg'),
  dict(id='assembly-forum', date='2026.01.30', cat='토론회', title='국회 토론회 ‘제로웨이스트로 가는 길: 예산으로 보는 자원순환정책’', text='예산으로 자원순환정책을 짚어 보는 국회 토론회를 주관했습니다.', photo='assembly-poster.jpg', link='record.html#assembly-forum-book', linkText='토론회 자료집 보기'),
- dict(id='bffp', date='2025.09.04', cat='연대', title='#BFFP 핵심 멤버 가입', text=''),
+ dict(id='bffp', date='2025.07.30', cat='연대', title='#BFFP 핵심 멤버 가입', text=''),
  dict(id='gaia', date='2025.07.17', cat='연대', title='세계소각대안연맹(GAIA) 회원단체 승인', text=''),
  dict(id='launch', date='2025.06.30', cat='행사', title='마포자원순환네트워크 발족식과 포럼 ‘소각장 너머 제로웨이스트 도시로’', text='마포구의회 다목적실에서 발족을 선언하고 포럼을 열었습니다.', photo='launch-ceremony.jpg,launch-declaration.jpg,launch-forum-group.jpg,launch-forum-talk.jpg'),
  dict(id='guide', date='2025.06.30', cat='발간', title='『제로 웨이스트 도시를 위한 안내서』 공식 한국어판 발간', text='마포자원순환네트워크와 서울환경연합이 제로 웨이스트 유럽(Zero Waste Europe)의 「The Zero Waste Masterplan」을 함께 번역해 공식 한국어판으로 펴냈습니다.', photo='assets/guide-cover.png', link='/record/zw-city-guide.html'),
@@ -50,7 +50,7 @@ HISTORY = [
  ('2024.12.17','마포자원순환네트워크 준비 초동모임'),
  ('2025.06.30','마포자원순환네트워크 발족식\n포럼 ‘소각장 너머 제로웨이스트 도시로’ 공동 주최\n『제로 웨이스트 도시를 위한 안내서』 공식 한국어판 발간'),
  ('2025.07.17','세계소각대안연맹(GAIA) 회원단체 승인'),
- ('2025.09.04','#BFFP 핵심 멤버 가입'),
+ ('2025.07.30','#BFFP 핵심 멤버 가입'),
  ('2025.12','GAIA 전환기금으로 제로웨이스트 공공기관 만들기 사업 진행'),
  ('2026.01.30','국회 토론회 ‘제로웨이스트로 가는 길: 예산으로 보는 자원순환정책’ 주관'),
  ('2026.02','서울 자치구 연대 ‘모두!자원순환네트워크’ 첫 모임'),
@@ -62,7 +62,7 @@ HISTORY = [
 PARTNERS = [
  dict(name='서울환경연합', role='포럼·토론회 공동 주최, 환경디딤돌상 수여'),
  dict(name='GAIA 세계소각대안연맹', role='회원단체 (2025.7.17)'),
- dict(name='#BFFP', role='핵심 멤버 (2025.9.4), 슈퍼마켓 감사 협력'),
+ dict(name='#BFFP', role='핵심 멤버 (2025.7.30), 슈퍼마켓 감사 협력'),
  dict(name='마포구', role='제로웨이스트 공동주택 모델 만들기 사업 발주'),
  dict(name='다정한 재단', role='‘다정한 기금’으로 슈퍼마켓 감사 지원'),
 ]
