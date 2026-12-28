@@ -35,7 +35,8 @@ window.MZ_DATA = {
    "photo": "press-banner.jpg",
    "upcoming": true,
    "when": "",
-   "link": ""
+   "link": "/activity/supermarket-audit-2026.html",
+   "linkText": "기자회견 내용·주장 쉽게 읽기"
   },
   {
    "id": "supermarket-audit",
@@ -47,7 +48,7 @@ window.MZ_DATA = {
     "#BFFP(Break Free From Plastic)가 진행하는 ‘전 세계 슈퍼마켓 포장재 감사’에 2026년 처음으로 한국이 참여했습니다. 2025년 25개국이 조사한 데 이어, 한국에서는 마포자원순환네트워크와 알맹상점이 함께 시민 감사단을 모집해 첫 모니터링을 진행했습니다.",
     "지역과 나이에 상관없이 시민 누구나 참여할 수 있었고, 5월 15일부터 7월 31일까지 각자 전국의 대형 슈퍼마켓 1곳 이상을 제공된 키트로 조사하고 기록했습니다. 조사에는 매장당 1시간에서 2시간 넘게 걸렸고, 참가자는 온라인 사전 안내와 교육을 들었습니다.",
     "조사 대상은 매출 순 국내 5대 유통사(이마트, 롯데쇼핑, 홈플러스, GS리테일, 하나로마트)였습니다. 전국 10개 시·도 53개 매장의 조사 결과는 2026년 #BFFP 글로벌 슈퍼마켓 감사에 수록되어, 전 세계 슈퍼마켓 포장재를 바꾸는 데 쓰입니다.",
-    "한국 결과는 2026년 11월 25일 기자회견에서 발표합니다."
+    "한국 결과는 2026년 11월 25일 기자회견에서 발표했습니다. 조사 결과와 우리의 요구는 기자회견 소식과 활동 페이지에서 확인할 수 있습니다."
    ],
    "info": [
     [
@@ -74,7 +75,7 @@ window.MZ_DATA = {
    "photo": "audit-recruit-poster.jpg,audit-card-1.jpg,audit-card-2.jpg,audit-card-3.jpg",
    "upcoming": false,
    "when": "",
-   "link": "post.html#press-supermarket",
+   "link": "/news/press-supermarket.html",
    "linkText": "결과 발표 기자회견 소식"
   },
   {
@@ -164,7 +165,7 @@ window.MZ_DATA = {
   },
   {
    "id": "bffp",
-   "date": "2025.09.04",
+   "date": "2025.07.30",
    "cat": "연대",
    "title": "#BFFP 핵심 멤버 가입",
    "text": "",
@@ -291,7 +292,7 @@ window.MZ_DATA = {
    "text": "#BFFP와 함께 2026년 6월 슈퍼마켓 감사를 진행했습니다. 결과는 곧 기자회견으로 발표합니다.",
    "meta": "함께한 곳: #BFFP · 지원: 다정한 재단 ‘다정한 기금’",
    "photo": "",
-   "link": "",
+   "link": "/activity/supermarket-audit-2026.html",
    "_hide": false
   },
   {
@@ -333,7 +334,7 @@ window.MZ_DATA = {
    "period": "2025–",
    "title": "국제 연대",
    "text": "세계소각대안연맹(GAIA) 회원단체이자 #BFFP 멤버로, 세계의 제로웨이스트 도시·단체와 정책을 나누고 공동서명에 참여합니다.",
-   "meta": "GAIA 회원 (2025.7.17) · #BFFP 멤버 (2025.9.4)",
+   "meta": "GAIA 회원 (2025.7.17) · #BFFP 멤버 (2025.7.30)",
    "photo": "",
    "link": "",
    "_hide": false
@@ -548,7 +549,7 @@ window.MZ_DATA = {
    "_hide": false
   },
   {
-   "date": "2025.09.04",
+   "date": "2025.07.30",
    "text": "#BFFP 핵심 멤버 가입",
    "_hide": false
   },
@@ -618,7 +619,7 @@ window.MZ_DATA = {
   },
   {
    "name": "#BFFP",
-   "role": "핵심 멤버 (2025.9.4), 슈퍼마켓 감사 협력",
+   "role": "핵심 멤버 (2025.7.30), 슈퍼마켓 감사 협력",
    "_hide": false
   },
   {
@@ -649,7 +650,7 @@ window.MZ_DATA = {
   "발달장애청년허브 사부작 사회적협동조합": "assets/logos/sabujak.png",
   "백의민족": "assets/logos/baekuiminjok.png",
   "제로웨이스트도시랩": "assets/logos/zerowaste-city-lab.png",
-  "민트협동조합 봄봄마을정원사모임": "assets/logos/mint-bombom.png"
+  "봄봄마을정원사모임": "assets/logos/mint-bombom.png"
  },
  "guide": {
   "about": "",
